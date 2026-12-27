@@ -239,7 +239,7 @@ h1,h2{font-family:var(--heading-font);font-weight:800;letter-spacing:-.035em;lin
 .hero .hero-main-photo img{animation:photoArrive 1.25s ease-out backwards}
 @keyframes photoArrive{from{opacity:0;scale:1.06}to{opacity:1;scale:1}}
 .hero .hero-graphic-inset{
-  position:absolute;z-index:2;bottom:-2.3rem;left:8%;width:84%;
+  position:absolute;z-index:2;bottom:-2.3rem;left:8%;width:50%;
   margin:0;aspect-ratio:4/1;border-radius:0;border:1px solid #d7efcb;
   background:#eff7eb;box-shadow:0 15px 35px #041e1855;
   animation:heroEntrance 1s .55s backwards;
