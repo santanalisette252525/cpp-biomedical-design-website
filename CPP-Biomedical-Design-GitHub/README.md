@@ -1,4 +1,4 @@
-# Cal Poly Pomona Biomedical Design — website
+# Cal Poly Pomona Biomedical Design- website
 
 Static website for GitHub Pages. No npm, framework, backend, API key, build command, or paid animation service is required. The existing design, Playfair headings, square frames, DNA, floating particles and original fades are retained. Project focus panels expand independently.
 
