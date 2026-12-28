@@ -75,10 +75,10 @@ window.CLUB_CONTENT = {
   // ===== EVENTS =====
 
   "events.title": "Beyond our projects.",
-  "events.intro": "Technical workshops, industry networking, guest speakers and professional development.",
+  "events.intro": "Professional development, club meetings, industry networking, and guest speakers.",
 
   "event1.title": "General meetings",
-  "event2.title": "Workshops",
+  "event2.title": "Professional development",
   "event3.title": "Industry engagement",
 
 
