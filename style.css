@@ -756,3 +756,49 @@ html.no-scroll-entrance .hero-scroll{animation:none!important}
         margin-top: 2.5rem;
     }
 }
+/* Technical Leadership Headshots */
+
+.lead-headshots {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+    margin-top: 1.25rem;
+}
+
+.lead-headshots .photo-slot {
+    aspect-ratio: 1/1;
+}
+
+.lead-headshots .photo-caption {
+    background: #f7fbf5;
+    color: #0c3b2c;
+    font-size: .95rem;
+    font-weight: 700;
+    padding: .85rem;
+    margin: 0;
+}
+
+.lead-group {
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+@media (max-width: 600px) {
+    .lead-headshots {
+        gap: .5rem;
+    }
+
+    .lead-group {
+        padding: .75rem;
+    }
+
+    .lead-headshots .photo-caption {
+        font-size: .75rem;
+        padding: .5rem;
+    }
+
+    .lead-headshots .placeholder {
+        font-size: .7rem;
+        padding: .25rem;
+    }
+}
