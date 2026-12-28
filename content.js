@@ -48,6 +48,7 @@ window.CLUB_CONTENT = {
   "founder2.name": "Yusuf Shalaby",
 
   "secretary.name": "Kimberly Martinez",
+   "advisor.name": "Daniel Gonzalez",
 
 
   // ===== WEARABLE DEVICES LEADS =====
