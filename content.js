@@ -4,47 +4,103 @@
    The original text in index.html is a fallback if JavaScript is unavailable.
    If editing text in index.html directly, also update (or remove) its data-copy binding. */
 window.CLUB_CONTENT = {
+
+  // ===== HOMEPAGE =====
+
   "home.description": "An interdisciplinary, student-led organization addressing unmet healthcare needs through research, engineering and hands-on design.",
+
+
+  // ===== ABOUT US =====
+
   "about.title": "Where engineering meets healthcare.",
   "about.paragraph1": "We bring students from different disciplines together to develop biomedical engineering concepts, conduct technical design reviews, and build prototypes.",
   "about.paragraph2": "Our goal is to address real healthcare needs while helping students develop practical skills and connect with industry professionals.",
+
+
+  // ===== PROJECTS =====
+
   "projects.intro": "Explore the concepts our three technical teams are developing.",
+
   "project1.team": "Wearable Devices",
   "project1.title": "Inflatable Fall Protection Vest",
   "project1.description": "Exploring wearable fall detection and protection.",
   "project1.focus": "Fall detection, protective deployment, wearable integration and prototype testing.",
+
   "project2.team": "Medical Robotics",
   "project2.title": "LVAD Driveline Anchor & Monitoring",
   "project2.description": "Exploring driveline stabilization and monitoring.",
   "project2.focus": "Driveline anchoring, sensor integration and monitoring concepts.",
+
   "project3.team": "Assistive Technology",
   "project3.title": "Pressure Injury Prevention Cushion",
   "project3.description": "Exploring pressure monitoring and adaptive support.",
   "project3.focus": "Pressure distribution, sensing arrays and adaptive cushion support.",
+
   "projects.note": "Student engineering concepts in development.",
-  "team.title": "Built by students.",
-  "team.intro": "Meet the people behind our projects, technical leadership and club initiatives.",
-  "team.boardCaption": "Executive board",
-  "officer1.nameAndRole": "Name · Role",
-  "officer2.nameAndRole": "Name · Role",
-  "officer3.nameAndRole": "Name · Role",
-  "officer4.nameAndRole": "Name · Role",
+
+
+  // ===== EXECUTIVE LEADERSHIP =====
+
+  "team.title": "Where it all began.",
+  "team.intro": "Meet the people behind Biomedical Design.",
+
+  "founder1.name": "Lisette Santana",
+  "founder2.name": "Yusuf Shalaby",
+
+  "secretary.name": "Kimberly Martinez",
+
+
+  // ===== WEARABLE DEVICES LEADS =====
+
+  "lead1.name": "Lead Name",
+  "lead2.name": "Lead Name",
+  "lead3.name": "Lead Name",
+
+
+  // ===== MEDICAL ROBOTICS LEADS =====
+
+  "lead4.name": "Lead Name",
+  "lead5.name": "Lead Name",
+  "lead6.name": "Lead Name",
+
+
+  // ===== ASSISTIVE TECHNOLOGY LEADS =====
+
+  "lead7.name": "Lead Name",
+  "lead8.name": "Lead Name",
+  "lead9.name": "Lead Name",
+
+
+  // ===== EVENTS =====
+
   "events.title": "Beyond our projects.",
   "events.intro": "Technical workshops, industry networking, guest speakers and professional development.",
+
   "event1.title": "General meetings",
   "event2.title": "Workshops",
   "event3.title": "Industry engagement",
+
+
+  // ===== SPONSORSHIPS =====
+
   "sponsors.title": "Support the next generation of innovators.",
   "sponsors.intro": "Your support helps students develop practical engineering skills and move their project concepts toward prototypes.",
+
   "sponsors.support1": "Financial contributions",
   "sponsors.support2": "Electronic components",
   "sponsors.support3": "Prototyping materials",
   "sponsors.support4": "Engineering equipment",
   "sponsors.support5": "Software & licensing",
   "sponsors.support6": "Manufacturing services",
+
   "sponsors.logosTitle": "Sponsor logo space",
+
+
+  // ===== CONTACT =====
+
   "contact.title": "Build with us.",
   "contact.description": "Connect with our student organization at Cal Poly Pomona.",
   "contact.buttonLabel": "Visit myBAR",
   "contact.url": "https://mybar.cpp.edu/"
+
 };
