@@ -594,7 +594,50 @@ html.no-scroll-entrance .hero .hero-graphic-inset,
 html.no-scroll-entrance .hero-scroll{animation:none!important}
 @media(max-width:1030px){
   html:not(.site-ready) .nav-toggle{display:none}
+  
   html:not(.site-ready) #navigation{display:flex;position:static;flex-flow:row wrap;width:100%;padding:0}
   html:not(.site-ready) .nav-inner{flex-wrap:wrap;padding-block:.75rem}
 }
+/* Navigation Bar Logo */
+.brand-mark {
+    position: relative;
+    width: 270px;
+    height: 90px;
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    flex-shrink: 0;
+    overflow: hidden;
+}
 
+.brand-mark img {
+    position: absolute;
+    inset: -5px 0 auto 0;
+    width: 100%;
+    height: 110%;
+    object-fit: contain;
+    object-position: left center;
+}
+
+/* Navigation Margins */
+.site-header .container {
+    width: 99%;
+    max-width: none;
+}
+
+/* Mobile Logo */
+@media (max-width: 600px) {
+    .brand-mark {
+        width: 170px;
+        height: 65px;
+    }
+
+    .brand-mark img {
+        inset: 0;
+        height: 100%;
+    }
+
+    .site-header .container {
+        width: 96%;
+    }
+}
