@@ -241,19 +241,24 @@ h1,h2{font-family:var(--heading-font);font-weight:800;letter-spacing:-.035em;lin
 .hero .hero-graphic-inset {
     position: absolute;
     z-index: 2;
+
+    /* Position */
     bottom: -2.3rem;
     left: 20%;
 
-    width: 300px;
-    height: 100px;
-    max-width: 90%;
+    /* Dimensions */
+    width: 60%;
+    height: 30%;
     aspect-ratio: auto;
 
+    /* Appearance */
     margin: 0;
     border-radius: 0;
     border: 1px solid #d7efcb;
     background: #eff7eb;
     box-shadow: 0 15px 35px #041e1855;
+
+    /* Animation */
     animation: heroEntrance 1s .55s backwards;
 }
 .hero .placeholder{color:#244d32}
