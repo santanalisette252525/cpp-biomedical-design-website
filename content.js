@@ -12,7 +12,7 @@ window.CLUB_CONTENT = {
 
   // ===== ABOUT US =====
 
-  "about.title": "Creating the opportunities we wanted.,
+  "about.title": "Creating the opportunities we wanted.",
   "about.paragraph1": "As Cal Poly Pomona's first project-based biomedical design club, we are creating a space for students across disciplines to explore the intersection of engineering and healthcare through hands-on projects, technical design reviews, research, and industry collaboration.",
   "about.paragraph2": "Built from the ground up through student initiative and limited resources, our vision is to expand opportunities in biomedical engineering and establish a lasting foundation for future generations of biomedical innovators at Cal Poly Pomona.",
 
