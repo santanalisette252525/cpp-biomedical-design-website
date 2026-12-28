@@ -238,11 +238,23 @@ h1,h2{font-family:var(--heading-font);font-weight:800;letter-spacing:-.035em;lin
 @keyframes heroShine{0%,35%{background-position:110% 0}85%,100%{background-position:-110% 0}}
 .hero .hero-main-photo img{animation:photoArrive 1.25s ease-out backwards}
 @keyframes photoArrive{from{opacity:0;scale:1.06}to{opacity:1;scale:1}}
-.hero .hero-graphic-inset{
-  position:absolute;z-index:2;bottom:-2.3rem;left:8%;width:70%;
-  margin:0;aspect-ratio:2.67/1;border-radius:0;border:1px solid #d7efcb;
-  background:#eff7eb;box-shadow:0 15px 35px #041e1855;
-  animation:heroEntrance 1s .55s backwards;
+.hero .hero-graphic-inset {
+    position: absolute;
+    z-index: 2;
+    bottom: -2.3rem;
+    left: 20%;
+
+    width: 300px;
+    height: 100px;
+    max-width: 90%;
+    aspect-ratio: auto;
+
+    margin: 0;
+    border-radius: 0;
+    border: 1px solid #d7efcb;
+    background: #eff7eb;
+    box-shadow: 0 15px 35px #041e1855;
+    animation: heroEntrance 1s .55s backwards;
 }
 .hero .placeholder{color:#244d32}
 .hero .placeholder small{color:#3d6446}
