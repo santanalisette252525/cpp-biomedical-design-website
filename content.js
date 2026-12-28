@@ -100,7 +100,7 @@ window.CLUB_CONTENT = {
 
   "contact.title": "Build with us.",
   "contact.description": "Connect with our student organization at Cal Poly Pomona.",
-  "contact.buttonLabel": "Become a Member",
+  "contact.buttonLabel": "Join us on CPP JOIN",
   "contact.url": "https://25live.collegenet.com/pro/cpp#!/connect25"
 
 };
