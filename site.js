@@ -91,21 +91,47 @@ const menu = document.querySelector('.nav-toggle');
     if (viewerTrigger) viewerTrigger.focus({preventScroll:true});
   });
 
-  // Images you upload to assets/ automatically replace their matching placeholders.
-  // Missing images keep the placeholder visible instead of displaying broken icons.
-  document.querySelectorAll('[data-image]').forEach(slot => {
+// Lazy loading for website images
+function loadPhoto(slot) {
     const img = new Image();
+
     img.alt = slot.dataset.alt || '';
+    img.decoding = 'async';
+
     img.onload = () => {
-      slot.querySelector('.placeholder')?.remove();
-      slot.classList.add('has-image');
-      slot.appendChild(img);
-      if (slot.closest('main > .section') && !slot.classList.contains('photo-logo')) {
-        addPhotoViewer(slot, img);
-      }
+        slot.querySelector('.placeholder')?.remove();
+        slot.classList.add('has-image');
+        slot.appendChild(img);
+
+        if (slot.closest('main > .section') &&
+            !slot.classList.contains('photo-logo')) {
+            addPhotoViewer(slot, img);
+        }
     };
+
     img.src = slot.dataset.image;
-  });
+}
+
+const photoObserver = 'IntersectionObserver' in window
+    ? new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                loadPhoto(entry.target);
+                observer.unobserve(entry.target);
+            }
+        });
+    }, {
+        rootMargin: '350px'
+    })
+    : null;
+
+document.querySelectorAll('[data-image]').forEach(slot => {
+    if (slot.closest('.hero, .site-header') || !photoObserver) {
+        loadPhoto(slot);
+    } else {
+        photoObserver.observe(slot);
+    }
+});
 
 
 })();
